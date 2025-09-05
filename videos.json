@@ -1,0 +1,17 @@
+[
+{
+"id": "VID-1001",
+"src": "assets/videos/sample1.mp4",
+"title": "ویدئوی اول"
+},
+{
+"id": "VID-1002",
+"src": "assets/videos/sample2.mp4",
+"title": "ویدئوی دوم"
+},
+{
+"id": "VID-1003",
+"src": "assets/videos/sample3.mp4",
+"title": "ویدئوی سوم"
+}
+]
